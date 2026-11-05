@@ -11,6 +11,7 @@
 | [05-collateral-and-recovery.md](05-collateral-and-recovery.md) | 抵押品经济学与违约回收率前瞻 | "时租已崩、卡价未崩"裂口（无制度化市价重估机制）；回收率：SPV 项目债 40–70 美分、neocloud GPU 抵押贷 30–50、无担保 vendor financing 0–20；与离电力硬资产的距离成正比 |
 | [06-private-credit-valuation.md](06-private-credit-valuation.md) | NAV 自估纪律与爆裂时点 | 同一贷款跨管理人价差 14pt（Medallia 实锤）；爆裂触发排序：赎回挤兑 × 银行抵押品下调（已在发生）> 审计年报季（2027 年 2–3 月是确定性窗口）> First Brands 式随机冲击；软件贷款 $600–750B 敞口是"AI 颠覆借款人而非 AI 公司"的反直觉传导链 |
 | [07-contagion-map-dashboard.md](07-contagion-map-dashboard.md) | 收官：传染路径五环图 + 死亡次序预测 + 15 指标债务仪表盘 | 环 3（Oracle RPO 质疑/其他 neocloud 再融资）是传导判决点；仪表盘 7 项映射现有 CHK、8 项新增候选留待 2026-10 季度回顾裁决 |
+| [08-regulatory-slowdown-debt-chain.md](08-regulatory-slowdown-debt-chain.md) | 延伸篇：州级数据中心监管收紧（中选后"暂停令"政治地图）× 债务链传导解剖 | 风险不在暂停令本身，而在暂停窗口（2027H1）与 DDTL 提款死线/租约 long-stop/完工测试/一级冻结的日历叠加——最脆弱时点独立收敛于 2027Q2–Q4，与 02 篇到期墙窗口重合；Jupiter 不可抗力＝"延误→租金递延→项目债折价 9–11c"的首个实证定价模板 |
 
 ## 跨篇注意事项
 
