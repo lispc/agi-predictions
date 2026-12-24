@@ -19,13 +19,13 @@
 - **身份**：前 Open Philanthropy 研究员 → OpenAI 治理/预测 → 2024-05 辞职（被剥夺既得股权，成为 OpenAI 著名批评者）→ 创办 AI Futures Project。p(doom) ~70–80%。
 - **战绩**：社区公认最强预测记录。《What 2026 looks like》(2021，ChatGPT 之前) 预判了 CoT 推理与推理期 scaling，事后评分极高。
 - **重要文章**：《When Will AI Be Able to Substantially Automate AI Research?》(2021，里程碑分解式时间线报告)；《What 2026 looks like》(2021)；AI 2027 (2025)；季度时间线更新（blog.aifutures.org）；《AI 2040: Plan A》(2026，转向策略)。
-- **演变（时间线三段式）**：2021 中世纪中位（分解报告）→ 2022–2023 ChatGPT 后急剧缩短 → 2025 起进入"边推边校"模式：SC 中位 2027→2028（2025 中）→ 又推迟（2025-12 模型修订）→ 2026-04 又提前 → 2026 转向"如何应对"的策略写作。他是"**预测者对自己的预测负责**"这一文化最好的 exemplar。
+- **演变（时间线三段式）**：2021 中世纪中位（分解报告）→ 2022–2023 ChatGPT 后急剧缩短 → 2025 起进入"边推边校"模式：SC 中位 2027→2028（2025 中）→ 又推迟（2025-12 模型修订）→ 2026-04 又提前 → 2026 转向"如何应对"的策略写作。他是"**预测者对自己的预测负责**"这一文化最好的 exemplar。→ **2026 Q4 更新（2026-12-24）**：2026-08 Q2.5 模型更新将 AC 中位定于 **2027-12**（已登记 **EXT-090**）；**2026-11** 在 METR 11-05 Anthropic 内部评估（AECI 1.9x）发布后，与 Lifland 联发 **Q3.5 更新**《Looks Like the Intelligence Explosion Will Happen in 2027 After All》（aifutures.org [中-高]），判断进度较 AI 2027 原剧本提前约 5 个月，将超人类 AI 研究员（SAR）预期再次拉回 **2027 年**并称智能爆炸"正在轨道上"。（注：保留 EXT-090 原值不回改，Q3.5 是否新开 EXT 留 2027-01 季度回顾裁决。）
 
 ## 3. Zvi Mowshowitz（"Don't Worry About the Vase" / Mechanize）
 
 - **身份**：前职业万智牌冠军，社区纪事者。每周《Zvi's AI News》是全社区事实上的新闻正史。p(doom) ~70%（2025-09 访谈口径）。
 - **重要文章**：《AI 2027: Responses》(2025，回应汇编的事实标准)；《Stages of Survival》（AI 风险应对阶段框架）；历年《Year in AI》；2025-04 创办 Mechanize（自动化工作的公司，他辩护说这让终局更 legible）。
-- **演变**：2023–2024 相对没那么悲观（数字口径不连贯，方向可信）→ 2025：明确主张"早期起飞已经在进行"、p(doom) 升到 ~70%；同期时间线"温和延长"（GPT-5 后、IMO 金牌之后），他的自报启发式是"时间线越短 p(doom) 越高"。他认为 AI 2027 的对齐分支**偏乐观**。→ **2026-09-24（AI #187）逆转回 AI 2027 轨道**："几乎完全在 AI 2027 轨道上"——证据为 Anthropic ARR $65B+、Astra-2 解决 100+ 数学公开问题、Claude 占 Anthropic 内部 AI 研发 26%；逆转其 2025 年 GPT-5 后的"温和延长"，未给新数值（`watch/capability/2026-09-28-forecaster-track-record.md`，[中]）。
+- **演变**：2023–2024 相对没那么悲观（数字口径不连贯，方向可信）→ 2025：明确主张"早期起飞已经在进行"、p(doom) 升到 ~70%；同期时间线"温和延长"（GPT-5 后、IMO 金牌之后），他的自报启发式是"时间线越短 p(doom) 越高"。他认为 AI 2027 的对齐分支**偏乐观**。→ **2026-09-24（AI #187）逆转回 AI 2027 轨道**："几乎完全在 AI 2027 轨道上"——证据为 Anthropic ARR $65B+、Astra-2 解决 100+ 数学公开问题、Claude 占 Anthropic 内部 AI 研发 26%；逆转其 2025 年 GPT-5 后的"温和延长"，未给新数值（`watch/capability/2026-09-28-forecaster-track-record.md`，[中]）。→ **2026 Q4 更新（2026-12-24）**：10 月《The Curve Bends You》（已入 `07-reading-log.md`）记录社区转向 pacing 操作化并自报 doom >50%；11–12 月（AI #198 /《Quickly, There's No Time》等 [中]）重点追踪 METR 1.9x 报告与 Christiano"6–12 个月接管窗口"警告，强化其"实验室只做寻常对齐（mundane alignment）、默认路径极度危险"的悲观基调。
 
 ## 4. Paul Christiano（Alignment Research Center 创始人）
 
@@ -48,7 +48,7 @@
 ## 7. Eli Lifland（elifland，Samotsvety / AI Futures Project）
 
 - **身份**：Samotsvety 预测组织联合负责人，Good Judgment Open/Metaculus 顶级超级预测员；AI 2027 联合作者与时间线预测主笔。
-- **演变（有完整公开记录，罕见）**：2022-09：2100 年前 TAI 81%、错齐接管 25% → 2023-01：2030 年前 AGI 31%、2041 年 50% → 2025-04：时间视界模型给超人类程序员中位 **2027-08** → 2025-05：接受批评后延长（模型内中位 2029-02）→ 2025-12：发布重构的 aifuturesmodel.com，披露 ~9 个月的代码 bug，综合中位 **2032.5**。维护 AI 2027 跟踪页；2026-08 上 AXRP 播客（第 50 期）详细讲解模型。
+- **演变（有完整公开记录，罕见）**：2022-09：2100 年前 TAI 81%、错齐接管 25% → 2023-01：2030 年前 AGI 31%、2041 年 50% → 2025-04：时间视界模型给超人类程序员中位 **2027-08** → 2025-05：接受批评后延长（模型内中位 2029-02）→ 2025-12：发布重构的 aifuturesmodel.com，披露 ~9 个月的代码 bug，综合中位 **2032.5**。维护 AI 2027 跟踪页；2026-08 上 AXRP 播客（第 50 期）详细讲解模型。→ **2026 Q4 更新（2026-12-24）**：2026-08 Q2.5 将 AC 模型中位从 2032.5 大幅前移至 **2029-03**（已登记 **EXT-091**，取代 EXT-034）；**2026-11** 在 METR 11-05 报告后联发 **Q3.5 更新**，进一步将 SAR 中位大幅压缩至 **2027 年中–年底**（aifutures.org [中-高]；是否新开 EXT 留 2027-01 季度回顾裁决）。
 - **意义**：他是"**预测流程透明化**"的最佳样本——每次修订都公开原因（新证据 vs 建模修正 vs bug）。
 
 ## 8. Robin Hanson（George Mason 大学经济系，Overcoming Bias）
@@ -90,5 +90,8 @@
 
 ## 收录边界说明
 
+- **2026 Q4 补充观察人物（暂未单列全文，供 2027-01 回顾扩容）**：
+  - **Nathan Lambert**（*Interconnects AI* / Trillium Labs）：2026-11/12 康奈尔演讲与播客（*"I expect rapid progress but not towards general superintelligence"* [中]）成为反"2027 硬起飞恐慌"的代表务实声音，认为模型本质是高效分布式 GPU 工程师而非通往失控 ASI 的跃迁，强调后训练成本墙（$50M+/年）与制度/工程瓶颈。
+  - **Arvind Narayanan**（普林斯顿）：其 *Normal Technology* 框架延伸至 2026-12 兴起的"验证经济"（verification economy）与弱环约束讨论（[中]），与 AI Futures 阵营构成清晰方法论对手盘。
 - Quintin Pope（乐观派第二人：《Reward is not the optimization target》2022）、Matthew Barnett（渐进怀疑派）等因篇幅未单列。
-- 取材截至 2026-08-27（2026-10-01 季度回顾：新增 §13 Bengio、更新 §3 Zvi 09-24 立场漂移）；p(doom) 数字多为自报口径，同名维基词条（P(doom)）汇总了出处。各作者带"flag"的数字（如 Habryka 的精确时间线、Soares 的"30 个月"）为方向性转述。
+- 取材截至 2026-08-27（2026-10-01 季度回顾：新增 §13 Bengio、更新 §3 Zvi 09-24 立场漂移；**2026-12-24 更新**：补 §2/§3/§7 2026 Q4 演变及 Lambert/Narayanan 观察注记）；p(doom) 数字多为自报口径，同名维基词条（P(doom)）汇总了出处。各作者带"flag"的数字（如 Habryka 的精确时间线、Soares 的"30 个月"）为方向性转述。

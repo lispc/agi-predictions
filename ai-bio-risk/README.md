@@ -1,6 +1,6 @@
 # AI 生物安全风险研究（ai-bio-risk）
 
-研究日期：2026-09-11。来源：Anthropic/OpenAI/DeepMind 官方政策文档与系统卡（一手）、arXiv/bioRxiv/Nature 系原文、RAND/SecureBio/NTI/JHU/Epoch 等机构报告、Metaculus/CDC/USDA 页面直查、Federal Register/白宫/国会/EU/UNODA/中国部委官网（一手）；四路并行研究代理建库，冲突口径并列呈现。
+研究日期：2026-09-11；最近更新：**2026-12-24**（补白宫 11-05 核酸筛查政策、加州 AB 1864 签署 / 纽约 A3283C 否决、S.3741 出委、BWC WG 12-11 共识、11–12 月双轨模型系统卡、DRC 埃博拉破 6,600 死与 H5N1 76 例）。来源：Anthropic/OpenAI/DeepMind 官方政策文档与系统卡（一手）、arXiv/bioRxiv/Nature 系原文、RAND/SecureBio/NTI/JHU/Epoch 等机构报告、Metaculus/CDC/USDA 页面直查、Federal Register/白宫/国会/EU/UNODA/中国部委官网（一手）；四路并行研究代理建库，冲突口径并列呈现。
 
 **定位：AI×生物安全是本仓库风险判断（p(doom) 12%）中唯一可能在"工具 AI 阶段"就兑现的灾难通道——它不依赖起飞、不依赖自动化研究员，因此与 [agi-timelines](../agi-timelines/README.md) 的时间线之争正交。本目录追踪三条线：能力侧（uplift 证据曲线）、实验室侧（阈值框架触及史）、治理侧（筛查/义务/条约），并以自然疫情（H5N1 等）为背景基线面。**
 
@@ -38,4 +38,4 @@
 
 ## 数据可信度总注
 
-实验室官网政策文档/系统卡、Federal Register/国会/中国部委原文、arXiv/Nature/RAND 原典、Metaculus/CDC/USDA/WHO 直查为高；NYT/BBC/FedScoop 高；Frontier Model Forum 汇编、governance.ai/Epoch/SecureBio 分析为中-高；Transformer/EA Forum/Zvi 及单条转述为中。各文件末尾附完整来源与"未能核实项"清单（合计约 20 项，最重要的三项：NTI–Palantir 合作传闻、GJO 当前值、纽约州法签署状态）。2026 年未经同行评审的预印本一律按低-中可信度对待。
+实验室官网政策文档/系统卡、Federal Register/国会/中国部委原文、arXiv/Nature/RAND 原典、Metaculus/CDC/USDA/WHO 直查为高；NYT/BBC/FedScoop 高；Frontier Model Forum 汇编、governance.ai/Epoch/SecureBio 分析为中-高；Transformer/EA Forum/Zvi 及单条转述为中。各文件末尾附完整来源与"未能核实项"清单（合计约 20 项，原三大项进度：NTI–Palantir 合作传闻未核实、GJO 当前值未核实、~~纽约州法签署状态~~ **2026-12-24 已核实遭州长否决**）。2026 年未经同行评审的预印本一律按低-中可信度对待。

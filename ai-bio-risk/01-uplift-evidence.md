@@ -63,7 +63,9 @@
 | 2025-02 | Evo 2（Arc+NVIDIA+Stanford） | 40B 参数、9.3 万亿核苷酸基因组模型 | 官方以**剔除真核病毒基因组**作为安全措施；后续分析（Trends in Genetics、JHU）与 BIORISKEVAL 指出**微调即可低成本恢复被滤能力**——数据过滤不是系统性屏障 |
 | 2025-02 | Google "AI co-scientist" | Gemini 2.0 多 agent 假设生成 | 后产品化；AMR/老药新用正用叙事 |
 | 2025-05 | FutureHouse Robin | 宣称首个端到端科学发现（干性 AMD 老药新用，经湿验证） | 里程碑意义在"端到端"，不在此题本身 |
-| 2025-03→2026 | Lila Sciences（Flagship 孵化） | 自动化实验室：$200M 种子（2025-03）→$235M A 轮（2025-09）→宣称自主评估约 **30 万 CAR-T 设计变体**并对外开放平台 | — |
+| 2025-03→2026 | Lila Sciences（Flagship 孵化） | 自动化实验室：$200M 种子（2025-03）→$235M A 轮（2025-09）→宣称自主评估约 **30 万 CAR-T 设计变体**并对外开放平台 | **2026-12-01 更新**：于 AWS re:Invent 与 Amazon 达成最高 **$100M** 合作（*Amazon Discovery Labs*，聚焦数据中心冷却液/低排放航油/包装/量子材料——**不涉及病原体设计** [高]）；NeurIPS 2026 发表分子与光谱多模态流匹配论文 [高] |
+
+> **2026-12-24 能力侧补记**：11–12 月新一代旗舰（Claude Fable 5.2 / Mythos 5.2、GPT-6.2/6.3 Astra、GPT-Ada、Gemini 4 Neon）均已完成内部/系统卡生物安全评估，但**均未公开与此前 SecureBio 322 题 / Anthropic 350 题可比的 VCT 绝对得分**（数据缺口，CHK-020 暂维持贴线待观察）；无新发表的同行评审"物理工作流正结果"uplift RCT（OUR-049 未变）。
 
 三条结构性观察：
 

@@ -16,7 +16,7 @@
 
 ## 二、版本史与修订方向
 
-**Anthropic RSP**：v1.0（2023-09-19）→ v2.0（2024-10-15，细化 ASL-3 预案）→ **v2.1（2025-03-31，新增"中等资源国家项目"阈值**："substantially uplift the development capabilities of moderately resourced state programs"——把国家级行为体写进框架）→ v2.2（2025-05-14）→ v3.0（2026-02-24，全面重写：Frontier Safety Roadmaps＋Risk Reports，新增超出 ASL-3 标准的 CBRN 阈值）→ v3.3（2026-05-26，修订"新型化生武器生产"阈值）→ v3.4（2026-07-08 现行）。
+**Anthropic RSP**：v1.0（2023-09-19）→ v2.0（2024-10-15，细化 ASL-3 预案）→ **v2.1（2025-03-31，新增"中等资源国家项目"阈值**："substantially uplift the development capabilities of moderately resourced state programs"——把国家级行为体写进框架）→ v2.2（2025-05-14）→ v3.0（2026-02-24，全面重写：Frontier Safety Roadmaps＋Risk Reports，新增超出 ASL-3 标准的 CBRN 阈值）→ v3.3（2026-05-26，修订"新型化生武器生产"阈值 **CB-2**，改为衡量是否可替代稀缺顶级专家将设计/武器化从数月压至数小时）→ **v3.4（2026-07-08 现行**：延续 v3 两层缓解结构——区分"Anthropic 单边承诺"与"需行业共同采纳的推荐基线"，并将过去刚性的单边硬暂停改为"对手条件化暂停"；明确 **ASL-4 / Threshold 4** 涵盖自动化初级 AI 研发等极端自治能力 [中-高]）。
 
 **OpenAI PF**：v0 概念（2023-10-25 DevDay）→ Beta（2023-12-18）→ v1（2024-05）→ **v2（2025-04-15，CBRN 收窄为"Biological and Chemical Capability"跟踪类别，新增 AI 自我改进类别**）。
 
@@ -44,6 +44,11 @@
 | 2026-09-14 | **SecureBio 第二次 OpenAI 预发布评估（GPT-6 Astra）**：VCT 322 题口径 ≈57.8%（双创新高，距 60% 警报线 2.2pp）；首个生成满足 in silico 可设计性阈值的 de novo 蛋白设计；railfree 版首个 ASE 满分；BioTIER 拒答率 82.9%（[securebio.org/blog/gpt-6-astra-pre-release-testing-report](https://securebio.org/blog/gpt-6-astra-pre-release-testing-report/) [高]）（2026-10-01 季度回顾追加） | 独立预发布评估覆盖扩张（1 家 2 次） |
 | 2026-09-22 | **Claude Opus 5.5 系统卡**：CB-1 非 CB-2（未越线）；VCT 自测 350 题口径 0.59（与 SecureBio 322 题口径题集不同，不可互比）；同时披露两项方法学弃用——弃用 DNA 筛查规避评估、CB 评估停用 helpful-only 变体（收缩点，持续盯）（[anthropic.com](https://www.anthropic.com) 系统卡，一手 [高]）（2026-10-01 季度回顾追加） | 未越线＋方法学收缩 |
 | 2026-09-29 | **Claude Sonnet 5.5 系统卡**：CB-1 非 CB-2（未越线）（[anthropic.com](https://www.anthropic.com) 系统卡，一手 [高]）（2026-10-01 季度回顾追加） | 未越线 |
+| 2026-11-02 | **Anthropic S-1/A 修订文件（SEC 一手 [高]）**：首次在证券法律文件中声明能力 *"may imminently meet RSP v3.1 Threshold 4"*（ASL-4 预警），但**非实测越线披露** | 法律风险预警（未越线） |
+| 2026-11-09 | **Claude Fable 5.2 / Mythos 5.2 系统卡**（[anthropic.com](https://www.anthropic.com) 一手 [高]）：开创同底模双轨发布——Fable 公开强过滤，Mythos 解除生物/网络过滤仅限 *Life Sciences / Cyber Verification Programs* 认证机构访问；**明确未越过 CBRN 限制阈值**（无公开 VCT 绝对分） | 双轨分级访问（未越线） |
+| 2026-11-17 / 12-11 / 12-21 | **OpenAI GPT-6.2 Astra / GPT-6.3 Astra / GPT-Ada 系统卡及增补**（[openai.com](https://openai.com) 一手 [高]）：**Bio/Chem 全部维持 High**（非 Critical），对照 **Cyber 维持 Critical**（ExploitBench 60%→90%→95%）与 **AI Self-Improvement 维持 High**；Ada 改走仅邀制 Voyager 预览 | 预防性/High 延续（生物未越最高档） |
+| 2026-11-18 | **Google DeepMind Gemini 4 Neon 模型卡**（[deepmind.google](https://deepmind.google) 一手 [高]）：相对锚模型 Argon 未达全面重评（MCC）门槛，延续 **"CBRN（生物）Uplift CCL 无法排除"** 的谨慎表述，持续部署纵深缓解（Carbon 10-28 限流发布） | 预防性缓解延续（未披露实测越线） |
+| 2026-12-03 | *跨国旁证（中国实验室）*：**MiniMax M4**（[中]）虽定位开源权重家族，但因**安全与高级密码分析评估暂缓开放权重**——呼应本目录对"中国头部模型商有无安全门控"的长期追踪 | 跨国安全门控初现 |
 
 **对照锚点（本仓库时间线）**：PF 的 Critical 档已被网络域**实触及**（GPT-6 Astra，2026-09-03，见 [watch/capability 第二期](../watch/capability/2026-09-09-ai-timeline-watch.md)）——生物域目前最高到"预防性按 High 处理"，**尚无任何实验室披露实测越过生物 Critical/ASL-4**。这条"网络先行、生物悬置"的错位是 CHK 设计的直接素材。
 

@@ -2,7 +2,7 @@
 
 > 本目录前身为 `lesswrong-ai-futurism`（2026-08-27 更名）——研究从 LessWrong 圈内话语起步，后扩展到圈外全景与我们自己的预测，故按主题重新命名。内容谱系未变。
 
-研究日期：2026-08-27。来源：lesswrong.com 及相关站点（ai-2027.com、AI Impacts、Open Philanthropy/Forethought、Metaculus 等），以及圈外信源（实验室博客、学术调查、投行研究、预测平台）——完整追踪信源清单见 [08-sources-index.md](08-sources-index.md)（2026-09-28 建）。
+研究日期：2026-08-27；最近更新：**2026-12-24**（补 2026 Q4 前沿发布潮、METR 11 月双报告、AI Futures Q3.5、阅读日志 4 条）。来源：lesswrong.com 及相关站点（ai-2027.com、AI Impacts、Open Philanthropy/Forethought、Metaculus 等），以及圈外信源（实验室博客、学术调查、投行研究、预测平台）——完整追踪信源清单见 [08-sources-index.md](08-sources-index.md)（2026-09-28 建）。
 
 主题：AI / AGI / ASI / RSI / takeoff / singularity / intelligence explosion / timelines。
 
@@ -22,4 +22,4 @@
 
 ## 一句话总览
 
-LessWrong 社区的时间线预测在 2020–2024 年间从"2050 左右"急剧缩短到"2030 左右"，2025 年 AI 2027 场景把讨论推向高峰，随后 2025 年底–2026 年出现一轮"回调"——作者团队自己把自动化编程的中位数推迟了 3–5 年到约 2032，主流聚合同样稳定在 2030–2031 附近，但不确定性区间极宽（80% CI 约 2027–2043）。
+LessWrong 社区的时间线预测在 2020–2024 年间从"2050 左右"急剧缩短到"2030 左右"，2025 年 AI 2027 场景把讨论推向高峰，随后 2025 年底–2026 年初出现一轮"回调"（自动化编程中位推迟到约 2032）。**2026 Q4 再起逆转**：METR 11-05 内部评估测得 Anthropic AECI 增速 1.9x（~80% 归因 AI 辅助）后，AI Futures Q3.5 将超人类 AI 研究员中位重新拉回 2027 年，同期 Fable 5.2 / GPT-6.3 Astra / GPT-Ada（ECI 177.4）密集发布；但宣布类预测市场年底腿仅 2–3%、且社区围绕起飞速度分裂为加速派 vs 制度/工程务实派（Lambert / Narayanan）。我方判断留待 2027-01 首周季度回顾校准。

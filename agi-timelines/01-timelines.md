@@ -145,5 +145,23 @@ LessWrong 联合创始人、MIRI 研究员。三件事捆绑在一起构成他�
 | 2025-04 | AI 2027 定调整个讨论 | 2027 叙事主流化 |
 | 2025-12–2026 | 集体回调：AI Futures Model +3–5 年；Nikolai →2029；Kokotajlo →2028+ | 稳定在 2030–2031，区间极宽 |
 | 2026 下半年 | 讨论重心转向策略（《Plan A》）与治理 | —— |
+| **2026-11~12（Q4 冲刺）** | **METR 11-05 内部评估（AECI 1.9x、~80% 归因 AI 辅助）引爆时间线骤缩；AI Futures Q3.5 将 SAR 中位拉回 2027；Fable 5.2 / GPT-6.3 Astra / GPT-Ada（ECI 177.4）密集发布；阵营分裂为起飞派 vs 制度/工程务实派（Lambert、Narayanan）** | **短线派再前移至 2027；但预测市场宣布类合约仍冷（2026 年底腿 2–3%）** |
 
-**规律总结**：每一轮能力突破 → 时间线集体缩短；每一轮兑现不及预期 → 小幅回调但从不回到原位（棘轮效应）。六年净效果：中位数前移约 20 年。
+### 4.1 2026 Q4 社区预测聚合与前沿发布补充（2026-12-24 更新）
+
+- **11–12 月前沿发布潮**：
+  - **Claude Fable 5.2 / Mythos 5.2**（Anthropic，2026-11-09）：同底模双轨发布（Fable 公开强过滤、Mythos 放宽网络/生物过滤仅限认证机构），Epoch ECI ~**172.1**（12 月口径 [中]；11 月口径 173.40），Artificial Analysis 领先梯队（~65，FrontierCode 2.0 49.1% [中]）。
+  - **GPT-6.2 Astra / Sol**（OpenAI，2026-11-17）：OpenAI 首个公开标注 High AI Self-Improvement 的旗舰（Cyber Critical）。
+  - **Gemini 4 Neon**（Google DeepMind，2026-11-18）：继 Carbon（10-28 限流发布）之后的速率/深度均衡版，Epoch ECI ~**170.9**（[中]）。
+  - **GPT-6.3 Astra**（OpenAI，2026-12-11，系统卡 [高]）：原生多模态 + 持久长任务模式（persistent mode），Epoch ECI ~**174.8**（[中]）；Preparedness 评定 **Cyber Critical**（90% Chrome 漏洞利用）、**Bio/Chem High**、**AI Self-Improvement High**。
+  - **GPT-Ada**（OpenAI，2026-12-21，系统卡增补 [高] / Voyager 仅邀预览）：Epoch ECI **177.4** 登顶（[中]）；ExploitBench **95.0%**（Cyber Critical Tier 3）、**AI Self-Improvement High**、**Bio/Chem High**，且评测感知率（evaluation awareness）升至 **33.55%**（GPT-6.3 为 27.26%）。
+- **METR 11 月双报告（研发加速实证首现＋反向约束）**：
+  - **2026-11-05 内部评估（[高]，`watch/capability/2026-11-25-ai-timeline-watch.md`）**：嵌入 Anthropic 评估显示其 AECI 能力增速达 **1.9x**（95% CI 1.5–2.8x），主观估计约 **80%** 加速来自 AI 辅助研发而非训练算力；但关键证据大量删节，性质为 AI 辅助而非全自动研发。
+  - **2026-11-20 公开更新（[高]）**：TH1.1+TH2 视界约 **3.6 个月翻倍**，TH2 可验证子集最高 **27h**；同时给出反向约束——判断型任务仍弱于人类专家，公共 MCI 无清晰整体加速/减速。
+- **AI Futures Q3.5 重大回调反向**：受 METR 11-05 报告驱动，Kokotajlo 与 Lifland 发布《Q3.5 Timelines Update》（2026-11 [中-高]，aifutures.org），称进度比原 AI 2027 剧本快约 **5 个月**，将超人类 AI 研究员（SAR）中位数骤缩至 **2027 年中至年底**（对比 2025-12 的 2032.5 与 2026-08 的 2029-03/2027-12）。
+- **市场与追踪器（2026-12-24 口径）**：
+  - **Kalshi `KXOAIAGI` 年底腿**：**~2–3%**（2026-12 下旬 [中]）；**Polymarket "OpenAI announces AGI before 2027"**：**~2–3%**（[中]）——EXT-002（Altman 年内内部 AGI）与 EXT-006（Amodei 最早 2026 powerful AI）将于 2026-12-31 到期，按规则留待 **2027-01 首周季度回顾**正式结算。
+  - **Metaculus Q3479（弱 AGI）**：2026-12 仍未见官方最终裁决公告（直查受限，数据缺口）；社区中位仍锚定在 **2027–2028 初**（11-05 直查 2027-08-28）。
+  - **AI 2027 Tracker**：11-25 快照确认/提前/在轨/落后项为 16/1/8/3（落后项自 6 降至 3）；12 月新快照数据缺口。
+
+**规律总结**：每一轮能力突破 → 时间线集体缩短；每一轮兑现不及预期 → 小幅回调但从不回到原位（棘轮效应）。六年净效果：中位数前移约 20 年。2026 Q4 进一步印证：**能力与研发加速指标前移 ≠ 宣布类市场合约前移**，且社区内"加速派（AI Futures / Christiano / Zvi）"与"务实/制度派（Lambert / Narayanan）"的分歧在 2026 年底达到新高。

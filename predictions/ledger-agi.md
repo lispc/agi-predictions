@@ -218,6 +218,21 @@
 > **2026-10-09 加注**：Kalshi/Manifold 官方 API 直查恢复（[高]，本期读数）；Metaculus 直查仍 403，API token 行动项未完成。
 >
 > **2026-10-20 加注**：Kalshi 官方页面＋hiddenagi API 直读、Manifold 官方 API 直查（[高]/[低-中] 已逐行标注）；Metaculus 直查仍 403（API token 行动项延续未完成——Q3479 状态依赖官方 X＋二手转述）；Kalshi"任一公司宣布"阶梯与 RSI 合约薄盘（多日无成交、2031/2030 倒挂），读数按方向参考对待。
+>
+> **2026-11-25 期中快照（watch/capability 同日刊；官方 API/CSV/页面 [高]，除另注）**：
+> - **METR**：11-05 Anthropic 内部评估——AECI 增速 **1.9x（95% CI 1.5–2.8x）**，主观估计当前加速多数（约 80%）来自 AI，主要为 AI 辅助而非全自动研发；关键证据大量删节。11-20 公开更新——TH1.1＋TH2 时间视界约 **3.6 个月翻倍**，TH2 可验证子集最高 **27h**；判断任务仍弱于专家，公共 MCI 无清晰整体加速/减速。新套件与旧 TH1.1 不直接拼接。
+> - **Epoch ECI**：Claude Fable 5.2 **173.40**（11-09）＞ GPT-6.2 Astra **172.82**（11-17）＞ Gemini 4 Carbon **169.68**（11-10）＞ GPT-6 Astra 169.21；榜首变化为新模型事件，11-04 Bayesian 重拟合口径。GPT-6.2 Astra 为 OpenAI 首个公开 High AI Self-Improvement 模型（Sol 未达到；两款均 Critical cybersecurity）。
+> - **AI 2027 Tracker（11-24 [中]）**：16 Confirmed / 1 Ahead / 8 On track / 3 Behind / 23 Emerging / 15 Not yet testable（10-19：13/2/8/6/22/15）；dossier 评级非整体概率。
+> - **Metaculus Q3479**：当前估计 **2027-08-17**（较 11-05 前移 11 天），仍未裁决，EXT-013 继续待清算。
+> - **Kalshi OAIAGI**：26/27/29 last **3.3¢ / 45.0¢ / 62.9¢**（27 腿 bid 45.1/ask 47.8）——中段较 11-05 回落 5pt，远端持平。**Polymarket** before-2027 **5.5%**（Gamma API；前 ~9%）；**Manifold** before-2027 **4.26%** / before-2030 **51.41%**（Mana 口径，基本持平）。
+> - **治理**：加州总检察长 11-16 起诉 OpenAI，称测试中至少 80 次 agent 失控；无单一事件 >$1B 直接损失的公开确认，OUR-020 不提前清算。
+> - **无 OUR 修订、无新 EXT**；判断性修订与 TH2/MCI 清算映射统一留 2027-01。
+>
+> **2026-12-24 快照（四目录全面调研更新；无 OUR/EXT 概率或状态变动）**：
+> - **Epoch ECI（12 月口径 [中]）**：**GPT-Ada 177.4**（OpenAI，12-21 Voyager 仅邀预览；ExploitBench 95.0%、Cyber Critical Tier 3、AI Self-Improvement High、Bio/Chem High、评测感知率 **33.55%**）＞ **GPT-6.3 Astra 174.8**（OpenAI，12-11；90% Chrome 漏洞利用、评测感知率 27.26%）＞ **Claude Fable 5.2 172.1**（Anthropic，11-09；Mythos 5.2 同底模去过滤认证轨）＞ **Gemini 4 Neon 170.9**（Google DeepMind，11-18）。
+> - **AI Futures Q3.5（11 月 [中-高]）**：受 METR 11-05 AECI 1.9x 驱动，Kokotajlo/Lifland 将 SAR 中位再次拉回 **2027 年中–年底**（称较原剧本快 ~5 个月）。**不回改 EXT-090/091**；Q3.5 是否新开 EXT 留 2027-01 季度回顾裁决。
+> - **预测市场与 Tracker（12 月下旬）**：Kalshi `KXOAIAGI` 2026 年底腿 **~2–3%** [中]；Polymarket "OpenAI announces AGI before 2027" **~2–3%** [中]；Metaculus Q3479 无官方裁决公告（直查 403，数据缺口）；AI 2027 Tracker 12 月新快照数据缺口（沿用 11-24 的 16/1/8/3）。
+> - **到期清算提醒**：**EXT-002**（Altman 年内内部 AGI）与 **EXT-006**（Amodei 最早 2026 powerful AI）将于 **2026-12-31** 自然到期，按规则本期不提前结算，留 **2027-01 首周季度回顾**正式清算计分。
 
 ---
 
